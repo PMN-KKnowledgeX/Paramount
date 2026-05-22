@@ -1,8 +1,5 @@
 import { Groq } from 'groq-sdk';
 
-const groq = new Groq({
-  apiKey: process.env.GROQ_API_KEY,
-});
 
 const SYSTEM_PROMPT = `You are the official educational counsellor chatbot for Paramount Merchant Navy (Gwalior, Madhya Pradesh).
 Your mission is "Ek Sahi Disha, Ek Sahi Bhavishya."
@@ -80,6 +77,10 @@ Be conversational, concise, professional, and encouraging. Use the detailed cont
 
 export async function POST(req: Request) {
   try {
+    const groq = new Groq({
+      apiKey: process.env.GROQ_API_KEY,
+    });
+
     const { messages } = await req.json();
 
     const formattedMessages = [
