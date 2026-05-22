@@ -1,7 +1,7 @@
 import { Groq } from 'groq-sdk';
 
 const groq = new Groq({
-  apiKey: process.env.GROQ_API_KEY || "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",
+  apiKey: process.env.GROQ_API_KEY,
 });
 
 const SYSTEM_PROMPT = `You are the official educational counsellor chatbot for Paramount Merchant Navy (Gwalior, Madhya Pradesh).
