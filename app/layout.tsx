@@ -8,7 +8,7 @@ import { SiteFooter } from '@/components/layout/site-footer';
 import { Toaster } from '@/components/ui/toaster';
 import { Toaster as SonnerToaster } from '@/components/ui/sonner';
 import { ScrollProgress } from '@/components/ui/scroll-progress';
-import { ChatbaseWidget } from '@/components/chat/chatbase-widget';
+import { CustomChatbot } from '@/components/chat/custom-chatbot';
 
 const inter = Inter({ subsets: ['latin'] });
 import { StructuredData } from '@/components/seo/structured-data';
@@ -67,7 +67,7 @@ export default function RootLayout({
           <SiteFooter />
           <Toaster />
           <SonnerToaster />
-          <ChatbaseWidget />
+          <CustomChatbot />
         </Providers>
       </body>
     </html>
