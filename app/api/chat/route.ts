@@ -41,7 +41,7 @@ export async function POST(req: Request) {
     console.log("CHAT API HIT");
 
     if (!process.env.GROQ_API_KEY) {
-      console.error("Missing GROQ_API_KEY");
+      console.error("Missing GROq_API_KEY");
 
       return Response.json(
         { error: "Server configuration error" },
@@ -125,6 +125,7 @@ export async function POST(req: Request) {
         Connection: "keep-alive",
       },
     });
+
 
   } catch (error: any) {
     console.error(
