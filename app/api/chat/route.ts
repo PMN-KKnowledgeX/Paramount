@@ -12,11 +12,14 @@ KNOWLEDGE BASE:
 1. ABOUT US & LEGACY
 - Coaching Name: Paramount Merchant Navy
 - Location: Gwalior, Madhya Pradesh
-- Founder & CEO: Aajay S. Rajput
+- Founder & CEO: Ajay Singh
+- Co-Founders: Trushna Kamble (3rd Officer, Seamate) and Abhishek Mehra (3rd Officer, Seamate)
 - Establishment: Since 2019
-- Helpline: +91-9630299049
+- Helpline: +91-9630299049 / +91-9796390723
 
 2. AVAILABLE COURSES & PRICING
+- ECHO BATCH (IMU-CET 2027, 1 year, specially for droppers): ₹11,999 — starts 15th December 2026
+- VICTOR BATCH (IMU-CET 2028 + Sponsorship, 2 years, Class 11 + 12 + IMU-CET): ₹20,999 — starts December 2026
 - IMU-CET FOUNDATION 2028: ₹13,999
 - IMU-CET FOUNDATION 2027: ₹9,999
 - IMU-CET 2027 + Sponsorship Combo: ₹6,999

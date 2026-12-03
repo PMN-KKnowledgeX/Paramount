@@ -114,8 +114,8 @@ function ScrollReveal({ children, className = '' }: { children: React.ReactNode;
 /* ─── Data ───────────────────────────────────────────────────────────── */
 const STATS = [
     { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
-    { icon: Trophy, value: 95, suffix: '%', label: 'Success Rate' },
-    { icon: Users, value: 15, suffix: '+', label: 'Expert Faculty' },
+    { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
+    { icon: Users, value: 9, suffix: '+', label: 'Expert Faculty' },
     { icon: Star, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
@@ -148,7 +148,7 @@ const FEATURES = [
     {
         icon: Trophy,
         title: 'Toppers Every Year',
-        desc: "Our students consistently rank in the top 10 at IMU-CET — a legacy we're proud to continue.",
+        desc: "Our students consistently secure top AIR ranks at IMU-CET — AIR 9, 413, 620, 889, 1156 and 1278 — a legacy we're proud to continue.",
     },
 ]
 
@@ -156,82 +156,86 @@ const FEATURES = [
 const TEACHERS: CardType[] = [
     {
         src: '/teacher3.png',
-        title: 'Prashant Nagarch',
-        category: 'Spoken & communication skills | 8 Years Exp.',
+        title: 'Anand Sir',
+        category: 'Maths | 10+ Years Exp.',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
-                <p>An expert in Spoken English and Communication with 8 years of invaluable teaching experience.</p>
-                <p>Specializes in soft skills and personality development, ensuring students project confidence and professionalism during maritime interviews.</p>
-                <p>His interactive sessions focus on fluency, public speaking, and the nuances of communication required for a global career at sea.</p>
+                <p>Veteran Mathematics faculty with over 10 years of teaching experience, known for his clear concepts and student-focused approach.</p>
+                <p>Masterfully simplifies calculus, algebra, and geometry, building strong foundational skills that translate directly into top IMU-CET rankings.</p>
+                <p>Focuses on concept clarity, exam-oriented teaching, and problem-solving to help students build confidence for competitive examinations.</p>
             </div>
-        )
+        ),
     },
     {
         src: '/teacher4.png',
-        title: 'Anand Bhadoriya',
-        category: 'Maths | 12 Years Exp.',
+        title: 'Faizan Sir',
+        category: 'Physics | 8+ Years Exp.',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
-                <p>Veteran Mathematics mentor bringing an impressive 12 years of teaching expertise to the team.</p>
-                <p>Masterfully simplifies calculus, algebra, and geometry, establishing strong foundational skills that translate directly into top rankings.</p>
-
+                <p>Dedicated Physics expert with over 8 years of experience, focused on making complex physics concepts simple and exam-oriented.</p>
+                <p>His clear explanations, practical approach, and strong conceptual focus help students tackle numerical problems with confidence and precision.</p>
+                <p>Builds a strong foundation and exam-oriented methodology for competitive examinations.</p>
             </div>
         ),
     },
     {
         src: '/teacher5.png',
-        title: 'Hirdesh Vyas',
-        category: 'English | 7 Years Exp.',
+        title: 'Dr. Anand Sir',
+        category: 'Chemistry | 8+ Years Exp.',
         className: 'object-top scale-[1] translate-x-0',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
-                <p>A seasoned educator with 7 years of experience specializing in English and Communication Skills.</p>
-                <p>Focuses not just on exam grammar and comprehension, but on building the confident communication needed for a successful maritime career and interviews.</p>
+                <p>Chemistry faculty with over 8 years of teaching experience, with an exam-oriented approach to Chemistry.</p>
+                <p>His methodical approach to organic and inorganic chemistry ensures students master the subject with ease and score high in IMU-CET.</p>
+                <p>Focuses on concept clarity, accuracy, and exam-oriented teaching for competitive examinations.</p>
             </div>
         ),
     },
     {
         src: '/teacher6.png',
-        title: 'Faizan Mansuri',
-        category: 'Physics | 5 Years Exp.',
+        title: 'Avdesh Sir',
+        category: 'Aptitude | 10+ Years Exp.',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
-                <p>Dedicated Physics expert with 5 years of experience uncomplicating core scientific principles.</p>
-                <p>His intuitive breakdown of complex topics empowers students to tackle numerical problems with confidence and precision.</p>
+                <p>Aptitude faculty with over 10 years of teaching experience, known for his logical approach, engaging teaching methods, and effective problem-solving techniques.</p>
+                <p>His ability to simplify complex aptitude concepts helps students develop speed, accuracy, and confidence for competitive examinations.</p>
+                <p>Focuses on logical thinking, exam-oriented teaching, and continuous improvement of accuracy.</p>
             </div>
         ),
     },
     {
         src: '/teacher7.png',
-        title: 'Gautam Pandey',
-        category: 'Aptitude | 7 Years Exp.',
+        title: 'Hirdesh Sir',
+        category: 'English | 10+ Years Exp.',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
-                <p>Dynamic Aptitude expert with 7 years of experience specializing in logical reasoning and quantitative techniques.</p>
-                <p>His strategic approach to problem-solving helps students navigate complex aptitude sections with speed and accuracy.</p>
+                <p>English faculty with over 10 years of teaching experience, known for his strong command of English, clear explanations, and student-focused teaching methodology.</p>
+                <p>Focuses not just on exam grammar and comprehension, but on building the confident communication needed for a successful maritime career and interviews.</p>
+                <p>Helps students develop fluency, accuracy, and the communication skills required at sea.</p>
             </div>
         ),
     },
     {
         src: '/teacher8.png',
-        title: 'Malket Singh',
-        category: 'General Knowledge | 8 Years Exp.',
+        title: 'Malkoot Sir',
+        category: 'General Knowledge | 10+ Years Exp.',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
-                <p>An expert in General Knowledge with 8 years of invaluable teaching experience.</p>
+                <p>General Knowledge faculty with over 10 years of teaching experience, bringing extensive knowledge to the classroom.</p>
                 <p>Specializes in comprehensive Current Affairs and Maritime GK coverage, ensuring students are unfazed by even the most obscure exam questions.</p>
-
+                <p>Focuses on concept clarity, exam-oriented teaching, and building strong awareness for competitive examinations.</p>
             </div>
         ),
     },
     {
         src: '/chemistryTeacher.jpeg',
-        title: 'Amar Jyoti Nirala',
-        category: 'Chemistry | 7 Years Exp.',
+        title: 'Abhishek Mehra',
+        category: 'Marine Knowledge & Interviews | 4+ Years Exp.',
         content: (
             <div className="text-gray-700 dark:text-gray-300 text-sm leading-relaxed space-y-3">
-                <p>Expert Chemistry faculty with 7 years of experience in simplifying complex chemical reactions and periodic table concepts.</p>
-                <p>His methodical approach to organic and inorganic chemistry ensures students master the subject with ease and score high in IMU-CET.</p>
+                <p>Marine Knowledge & Interviews faculty with over 4 years of teaching experience, a 3rd Officer who brings real-world knowledge from at sea directly into the classroom.</p>
+                <p>His unique experience onboard ships gives him a perspective that sets him apart from many maritime professionals.</p>
+                <p>Focuses on marine knowledge and interview preparation, preparing students for company-specific interviews and sponsorship selection.</p>
             </div>
         ),
     },
@@ -270,7 +274,7 @@ export function AboutPage() {
                         variants={FADE_UP}
                         className="mt-6 text-lg sm:text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed"
                     >
-                        Seven expert educators. One singular focus — crack IMU-CET in your{' '}
+                        Nine expert educators. One singular focus — crack IMU-CET in your{' '}
                         <span className="font-semibold text-gray-900 dark:text-white">very first attempt.</span>
                     </motion.p>
                 </ScrollReveal>
@@ -305,7 +309,7 @@ export function AboutPage() {
                             <motion.div variants={FADE_LEFT} className="relative aspect-[3/4] rounded-3xl overflow-hidden border border-gray-200 dark:border-white/10 shadow-2xl">
                                 <Image
                                     src="/teacher2.png"
-                                    alt="Aajay S. Rajput - Founder & CEO"
+                                    alt="Ajay Singh - Founder & CEO"
                                     fill
                                     className="object-cover object-top"
                                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -331,12 +335,12 @@ export function AboutPage() {
                                         WebkitTextFillColor: 'transparent',
                                     }}
                                 >
-                                    Aajay S. Rajput
+                                    Ajay Singh
                                 </span>
                             </motion.h2>
 
                             <motion.p variants={FADE_UP} className="text-lg text-gray-700 dark:text-gray-400 leading-relaxed mb-10">
-                                Visionary leader with 10+ years of experience in transforming maritime education. Aajay S. Rajput founded Paramount with a mission to make precise, high-quality IMU-CET education accessible to every student across India.
+                                Visionary leader with 10+ years of experience in transforming maritime education. Ajay Singh founded Paramount with a mission to make precise, high-quality IMU-CET education accessible to every student across India.
                             </motion.p>
 
 
@@ -350,7 +354,7 @@ export function AboutPage() {
                                 <div className="flex items-center gap-4 z-10 relative">
                                     <div className="w-10 h-10 rounded-full shrink-0" style={{ background: 'linear-gradient(135deg, #E8B84B 0%, #c9922a 100%)' }} />
                                     <div>
-                                        <div className="text-sm font-bold text-gray-900 dark:text-white leading-tight">Aajay S. Rajput</div>
+                                        <div className="text-sm font-bold text-gray-900 dark:text-white leading-tight">Ajay Singh</div>
                                         <div className="text-xs text-gray-500">Founder & CEO</div>
                                     </div>
                                 </div>

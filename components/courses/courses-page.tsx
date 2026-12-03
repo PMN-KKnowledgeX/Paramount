@@ -53,11 +53,14 @@ export function CoursesPage({ initialCourses }: { initialCourses: any[] }) {
     const [searchQuery, setSearchQuery] = useState('')
     const [currentSlide, setCurrentSlide] = useState(0)
 
+    // Fall back to the static course catalogue when no courses come from the database
+    const courses = initialCourses && initialCourses.length > 0 ? initialCourses : COURSES
+
     // Dynamically derive categories from actual course data
-    const categories = ['All', ...Array.from(new Set(initialCourses.map(c => c.category).filter(Boolean)))]
+    const categories = ['All', ...Array.from(new Set(courses.map(c => c.category).filter(Boolean)))]
 
     // Filter logic
-    const filteredCourses = initialCourses.filter(course => {
+    const filteredCourses = courses.filter(course => {
         const matchesCategory = activeCategory === 'All' || course.category === activeCategory
         const matchesSearch = !searchQuery ||
             course.title?.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -68,10 +71,10 @@ export function CoursesPage({ initialCourses }: { initialCourses: any[] }) {
     // Hero Slider Auto-advance
     useEffect(() => {
         const timer = setInterval(() => {
-            setCurrentSlide((prev) => (prev + 1) % 3)
+            setCurrentSlide((prev) => (prev + 1) % courses.length)
         }, 5000)
         return () => clearInterval(timer)
-    }, [])
+    }, [courses.length])
 
     return (
         <div className="min-h-screen bg-[#f7f7f5] dark:bg-gray-950 text-gray-900 dark:text-white font-sans selection:bg-[#E8B84B]/30 transition-colors duration-300">
@@ -90,8 +93,8 @@ export function CoursesPage({ initialCourses }: { initialCourses: any[] }) {
                         {/* Background Image with Dark Overlay */}
                         <div className="absolute inset-0 bg-black/60 z-10" />
                         <Image
-                            src={initialCourses[currentSlide]?.image_url || '/placeholder.png'}
-                            alt={initialCourses[currentSlide]?.title || 'Course'}
+                            src={courses[currentSlide]?.image_url || '/placeholder.png'}
+                            alt={courses[currentSlide]?.title || 'Course'}
                             fill
                             className="object-cover"
                             priority
@@ -120,7 +123,7 @@ export function CoursesPage({ initialCourses }: { initialCourses: any[] }) {
                                     transition={{ delay: 0.4 }}
                                     className="text-5xl md:text-7xl font-black tracking-tight text-white mb-4"
                                 >
-                                    {initialCourses[currentSlide]?.title || 'Featured Course'}
+                                    {courses[currentSlide]?.title || 'Featured Course'}
                                 </motion.h1>
 
 
@@ -130,8 +133,8 @@ export function CoursesPage({ initialCourses }: { initialCourses: any[] }) {
                                     transition={{ delay: 0.6 }}
                                     className="pt-8"
                                 >
-                                    {initialCourses[currentSlide]?.id && (
-                                        <Link href={`/courses/${initialCourses[currentSlide].id}`}>
+                                    {courses[currentSlide]?.id && (
+                                        <Link href={`/courses/${courses[currentSlide].id}`}>
                                             <Button
                                                 size="lg"
                                                 className="rounded-full px-10 h-14 text-base font-bold transition-all hover:scale-105"

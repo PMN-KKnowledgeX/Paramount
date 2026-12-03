@@ -34,3 +34,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local research / extraction artifacts
+.ocrvenv/
+brochures/
+google_drive/
+ocr_all.py
+ocr_echo.py
+ocr_output/
