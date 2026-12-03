@@ -127,9 +127,9 @@ const globeMarkers: GlobeMarker[] = [
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const STATS = [
-  { icon: Users, value: 50000, suffix: '+', label: 'Students Enrolled' },
-  { icon: Trophy, value: 95, suffix: '%', label: 'Success Rate' },
-  { icon: BookOpen, value: 50, suffix: '+', label: 'Expert Courses' },
+  { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
+  { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
+  { icon: Users, value: 100000, suffix: '+', label: 'Community' },
   { icon: GraduationCap, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
@@ -139,17 +139,17 @@ const FEATURES = [
   { icon: ShieldCheck, title: 'Proven Methodology', desc: 'A battle-tested 8+ year system that produces consistent first-attempt IMU-CET clearances.' },
   { icon: BookOpen, title: 'Live + Recorded Classes', desc: 'Attend live sessions or revisit recordings — never miss a concept on your journey to the sea.' },
   { icon: CheckCircle2, title: 'Full Mock Test Series', desc: 'IMU-CET pattern mocks with detailed solutions, performance analytics and rank predictions.' },
-  { icon: Trophy, title: 'Toppers Every Year', desc: 'Our cadets rank in the national top-10 at IMU-CET consistently — a legacy we are proud of.' },
+  { icon: Trophy, title: 'Toppers Every Year', desc: 'Our cadets consistently secure top AIR ranks at IMU-CET — AIR 9, 413, 620, 889, 1156 and 1278 — a legacy we are proud of.' },
 ]
 
 const TESTIMONIALS = [
-  { name: 'Arjun M.', rank: 'DNS', air: 'AIR 3', text: "Paramount Merchant Navy Institute's structured IMU-CET program and faculty support helped me achieve AIR 3. Every session felt like sailing with a compass!" },
-  { name: 'Priya S.', rank: 'Marine Engg', air: 'AIR 7', text: 'The recorded classes and PYQ drill sessions built my confidence for every section of IMU-CET. Best coaching for merchant navy.' },
-  { name: 'Rohit K.', rank: 'GP Rating', air: 'AIR 12', text: 'The personal attention and mock-test analytics were extraordinary. Paramount truly charts the right course for maritime aspirants.' },
+  { name: 'Arush', rank: 'IMU-CET Topper', air: 'AIR 9', text: "Paramount Merchant Navy Institute's structured IMU-CET program and faculty support helped me achieve AIR 9. Every session felt like sailing with a compass!" },
+  { name: 'Rishica', rank: 'IMU-CET Topper', air: 'AIR 413', text: 'The recorded classes and PYQ drill sessions built my confidence for every section of IMU-CET. Best coaching for merchant navy.' },
+  { name: 'Chamakya', rank: 'IMU-CET Topper', air: 'AIR 620', text: 'The personal attention and mock-test analytics were extraordinary. Paramount truly charts the right course for maritime aspirants.' },
 ]
 
 const MARQUEE_ITEMS = [
-  '⚓ IMU-CET Specialists', '🚢 DNS & Marine Engineering', '✦ 50,000+ Students',
+  '⚓ IMU-CET Specialists', '🚢 DNS & Marine Engineering', '✦ 10,000+ Students',
   '✦ 95% Success Rate', '⚓ GP Rating Prep', '🧭 Live & Recorded Classes',
   '✦ Toppers Every Year', '🌊 Full Mock Test Series',
 ]
@@ -235,7 +235,7 @@ export function HeroSection() {
                 India&apos;s most trusted coaching for{' '}
                 <span className="font-semibold text-gray-900 dark:text-white">IMU-CET</span> — the gateway to Merchant Navy.
                 Expert faculty, proven methodology, and an unmatched{' '}
-                <span className="font-semibold text-[#E8B84B]">95% first-attempt success rate</span>.
+                <span className="font-semibold text-[#E8B84B]">80% selection ratio</span>.
               </motion.p>
             </ScrollReveal>
           </div>

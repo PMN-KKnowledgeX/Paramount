@@ -13,36 +13,42 @@ const EASE = [0.22, 1, 0.36, 1] as const
 const EBOOKS_DATA = [
     {
         id: 1,
+        title: 'IMU-CET 2027 Module — English (2026 Edition)',
+        category: 'E-Books',
+        image: 'https://images.unsplash.com/photo-1546410531-bea5aaaa2103?q=80&w=2800&auto=format&fit=crop',
+    },
+    {
+        id: 2,
         title: 'Reasoning Booklet with mcqs',
         category: 'PYQ',
         image: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=2800&auto=format&fit=crop',
     },
     {
-        id: 2,
+        id: 3,
         title: 'Maths',
         category: 'E-Books',
         image: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=2800&auto=format&fit=crop',
     },
     {
-        id: 3,
+        id: 4,
         title: 'World Geography',
         category: 'E-Books',
         image: 'https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=2800&auto=format&fit=crop',
     },
     {
-        id: 4,
+        id: 5,
         title: 'Indian Geography English',
         category: 'E-Books',
         image: 'https://images.unsplash.com/photo-1587394676137-773dfceea00b?q=80&w=2800&auto=format&fit=crop',
     },
     {
-        id: 5,
+        id: 6,
         title: 'ENGLISH GRAMMER BOOK',
         category: 'Syllabus',
         image: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=2800&auto=format&fit=crop',
     },
     {
-        id: 6,
+        id: 7,
         title: 'English Vocabulary',
         category: 'E-Books',
         image: 'https://images.unsplash.com/photo-1546410531-bea5aaaa2103?q=80&w=2800&auto=format&fit=crop',
@@ -55,6 +61,9 @@ export function EbooksPage({ initialEbooks = [] }: { initialEbooks?: any[] }) {
     const [searchQuery, setSearchQuery] = useState('')
     const [activeCategory, setActiveCategory] = useState('All')
 
+    // Fall back to the static study materials catalogue when the database is empty
+    const ebooks = initialEbooks && initialEbooks.length > 0 ? initialEbooks : EBOOKS_DATA
+
     // Dynamically derive categories and normalize "E-Books" variations to prevent duplicates
     const getNormalizedCategory = (cat: string | undefined | null) => {
         if (!cat) return null;
@@ -64,9 +73,9 @@ export function EbooksPage({ initialEbooks = [] }: { initialEbooks?: any[] }) {
         return trimmed;
     };
 
-    const categories = ['All', ...Array.from(new Set(initialEbooks.map(ebook => getNormalizedCategory(ebook.category)).filter(Boolean)))];
+    const categories = ['All', ...Array.from(new Set(ebooks.map(ebook => getNormalizedCategory(ebook.category)).filter(Boolean)))];
 
-    const filteredEbooks = initialEbooks.filter((ebook) => {
+    const filteredEbooks = ebooks.filter((ebook) => {
         const matchesSearch = ebook.title.toLowerCase().includes(searchQuery.toLowerCase())
         const normalizedCat = getNormalizedCategory(ebook.category)
         const matchesCategory = activeCategory === 'All' || normalizedCat === activeCategory
