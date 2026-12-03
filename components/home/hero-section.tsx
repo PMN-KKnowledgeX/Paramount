@@ -150,7 +150,7 @@ const TESTIMONIALS = [
 
 const MARQUEE_ITEMS = [
   '⚓ IMU-CET Specialists', '🚢 DNS & Marine Engineering', '✦ 10,000+ Students',
-  '✦ 80% Selection Ratio', '⚓ GP Rating Prep', '🧭 Live & Recorded Classes',
+  '✦ 95% Success Rate', '⚓ GP Rating Prep', '🧭 Live & Recorded Classes',
   '✦ Toppers Every Year', '🌊 Full Mock Test Series',
 ]
 
