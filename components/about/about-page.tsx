@@ -155,7 +155,7 @@ const FEATURES = [
 /* ─── Teacher Data ───────────────────────────────────────────────────── */
 const TEACHERS: CardType[] = [
     {
-        src: '/teacher4.png',
+        src: '/teacher3.png',
         title: 'Anand Sir',
         category: 'Maths | 10+ Years Exp.',
         content: (
@@ -167,7 +167,7 @@ const TEACHERS: CardType[] = [
         ),
     },
     {
-        src: '/teacher6.png',
+        src: '/teacher4.png',
         title: 'Faizan Sir',
         category: 'Physics | 8+ Years Exp.',
         content: (
@@ -204,7 +204,7 @@ const TEACHERS: CardType[] = [
         ),
     },
     {
-        src: '/teacher5.png',
+        src: '/teacher7.png',
         title: 'Hirdesh Sir',
         category: 'English | 10+ Years Exp.',
         content: (
