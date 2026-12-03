@@ -115,7 +115,7 @@ function ScrollReveal({ children, className = '' }: { children: React.ReactNode;
 const STATS = [
     { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
     { icon: Trophy, value: 95, suffix: '%', label: 'Selection Ratio' },
-    { icon: Users, value: 9, suffix: '+', label: 'Expert Faculty' },
+    { icon: Users, value: 1,00,000, suffix: '+', label: 'Merchant Navy Community' },
     { icon: Star, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
@@ -274,7 +274,7 @@ export function AboutPage() {
                         variants={FADE_UP}
                         className="mt-6 text-lg sm:text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed"
                     >
-                        Nine expert educators. One singular focus — crack IMU-CET in your{' '}
+                        Expert team of  educators. One singular focus — crack IMU-CET in your{' '}
                         <span className="font-semibold text-gray-900 dark:text-white">very first attempt.</span>
                     </motion.p>
                 </ScrollReveal>
