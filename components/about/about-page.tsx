@@ -114,7 +114,7 @@ function ScrollReveal({ children, className = '' }: { children: React.ReactNode;
 /* ─── Data ───────────────────────────────────────────────────────────── */
 const STATS = [
     { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
-    { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
+    { icon: Trophy, value: 95, suffix: '%', label: 'Selection Ratio' },
     { icon: Users, value: 9, suffix: '+', label: 'Expert Faculty' },
     { icon: Star, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
