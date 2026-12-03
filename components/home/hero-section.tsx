@@ -127,9 +127,9 @@ const globeMarkers: GlobeMarker[] = [
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const STATS = [
-  { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
+  { icon: Users, value: 10,000, suffix: '+', label: 'Students Enrolled' },
   { icon: Trophy, value: 95, suffix: '%', label: 'Selection Ratio' },
-  { icon: Users, value: 100000, suffix: '+', label: 'Community' },
+  { icon: Users, value: 1,00,000, suffix: '+', label: 'Merchant Navy Community' },
   { icon: GraduationCap, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
