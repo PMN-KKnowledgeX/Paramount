@@ -12,7 +12,7 @@ KNOWLEDGE BASE:
 1. ABOUT US & LEGACY
 - Coaching Name: Paramount Merchant Navy
 - Location: Gwalior, Madhya Pradesh
-- Founder & CEO: Ajay Singh
+- Founder & CEO: Aajay S. Rajput
 - Co-Founders: Trushna Kamble (3rd Officer, Seamate) and Abhishek Mehra (3rd Officer, Seamate)
 - Establishment: Since 2019
 - Helpline: +91-9630299049 / +91-9796390723

@@ -30,9 +30,9 @@ export const COURSES: Course[] = [
         rating: 4.9,
         students: 1500,
         duration: '1 Year',
-        price: '₹11,999',
+        price: '₹13,999 (with module) / ₹11,999 (without module)',
         image_url: 'https://images.unsplash.com/photo-1546410531-bea5aaaa2103?q=80&w=3539&auto=format&fit=crop',
-        description: 'A 1-year intensive batch specially designed for droppers aiming for IMU-CET 2027. Complete concept coverage with notes, diagrams and PYQs, daily live classes, interview practice and English speaking — everything you need for Merchant Navy.',
+        description: 'A 1-year intensive batch specially designed for droppers aiming for IMU-CET 2027. Complete concept coverage with notes, diagrams and PYQs, daily live classes, interview practice and English speaking — everything you need for Merchant Navy. ₹13,999 with module / ₹11,999 without module.',
         features: [
             '1 Year Program — Specially for Droppers',
             'IMU-CET 2027 Preparation',

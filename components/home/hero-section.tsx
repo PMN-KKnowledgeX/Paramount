@@ -127,9 +127,9 @@ const globeMarkers: GlobeMarker[] = [
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const STATS = [
-  { icon: Users, value: 50000, suffix: '+', label: 'Students Enrolled' },
+  { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
   { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
-  { icon: BookOpen, value: 50, suffix: '+', label: 'Expert Courses' },
+  { icon: Users, value: 100000, suffix: '+', label: 'Community' },
   { icon: GraduationCap, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
@@ -149,8 +149,8 @@ const TESTIMONIALS = [
 ]
 
 const MARQUEE_ITEMS = [
-  '⚓ IMU-CET Specialists', '🚢 DNS & Marine Engineering', '✦ 50,000+ Students',
-  '✦ 95% Success Rate', '⚓ GP Rating Prep', '🧭 Live & Recorded Classes',
+  '⚓ IMU-CET Specialists', '🚢 DNS & Marine Engineering', '✦ 10,000+ Students',
+  '✦ 80% Selection Ratio', '⚓ GP Rating Prep', '🧭 Live & Recorded Classes',
   '✦ Toppers Every Year', '🌊 Full Mock Test Series',
 ]
 

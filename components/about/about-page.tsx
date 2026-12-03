@@ -309,7 +309,7 @@ export function AboutPage() {
                             <motion.div variants={FADE_LEFT} className="relative aspect-[3/4] rounded-3xl overflow-hidden border border-gray-200 dark:border-white/10 shadow-2xl">
                                 <Image
                                     src="/teacher2.png"
-                                    alt="Ajay Singh - Founder & CEO"
+                                    alt="Aajay S. Rajput - Founder & CEO"
                                     fill
                                     className="object-cover object-top"
                                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -335,12 +335,12 @@ export function AboutPage() {
                                         WebkitTextFillColor: 'transparent',
                                     }}
                                 >
-                                    Ajay Singh
+                                    Aajay S. Rajput
                                 </span>
                             </motion.h2>
 
                             <motion.p variants={FADE_UP} className="text-lg text-gray-700 dark:text-gray-400 leading-relaxed mb-10">
-                                Visionary leader with 10+ years of experience in transforming maritime education. Ajay Singh founded Paramount with a mission to make precise, high-quality IMU-CET education accessible to every student across India.
+                                Visionary leader with 10+ years of experience in transforming maritime education. Aajay S. Rajput founded Paramount with a mission to make precise, high-quality IMU-CET education accessible to every student across India.
                             </motion.p>
 
 
@@ -354,7 +354,7 @@ export function AboutPage() {
                                 <div className="flex items-center gap-4 z-10 relative">
                                     <div className="w-10 h-10 rounded-full shrink-0" style={{ background: 'linear-gradient(135deg, #E8B84B 0%, #c9922a 100%)' }} />
                                     <div>
-                                        <div className="text-sm font-bold text-gray-900 dark:text-white leading-tight">Ajay Singh</div>
+                                        <div className="text-sm font-bold text-gray-900 dark:text-white leading-tight">Aajay S. Rajput</div>
                                         <div className="text-xs text-gray-500">Founder & CEO</div>
                                     </div>
                                 </div>
