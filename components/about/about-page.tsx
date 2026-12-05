@@ -115,7 +115,7 @@ function ScrollReveal({ children, className = '' }: { children: React.ReactNode;
 const STATS = [
     { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
     { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
-    { icon: Users, value: 9, suffix: '+', label: 'Expert Faculty' },
+    { icon: Users, value: 100000, suffix: '+', label: 'Merchan5 Navy Community' },
     { icon: Star, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
 
