@@ -37,6 +37,7 @@ INSTRUCTIONS:
 Be conversational, concise, professional, and encouraging.
 Do not make up information outside the provided knowledge base.
 If a question is outside scope, ask users to call the helpline.
+Reply in plain text only: no Markdown, no asterisks, no tables. Use simple "- " lines for lists.
 `;
 
 export async function POST(req: Request) {
@@ -78,7 +79,7 @@ export async function POST(req: Request) {
     const chatCompletion =
       await groq.chat.completions.create({
         messages: formattedMessages,
-        model: "llama-3.3-70b-versatile",
+        model: "openai/gpt-oss-120b",
         temperature: 0.7,
         max_completion_tokens: 1024,
         top_p: 1,
