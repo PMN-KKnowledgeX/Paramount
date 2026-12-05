@@ -128,7 +128,7 @@ const globeMarkers: GlobeMarker[] = [
 // ─── Data ─────────────────────────────────────────────────────────────────────
 const STATS = [
   { icon: Users, value: 10000, suffix: '+', label: 'Students Enrolled' },
-  { icon: Trophy, value: 80, suffix: '%', label: 'Selection Ratio' },
+  { icon: Trophy, value: 95, suffix: '%', label: 'Selection Ratio' },
   { icon: Users, value: 100000, suffix: '+', label: 'Community' },
   { icon: GraduationCap, value: 8, suffix: '+', label: 'Years of Excellence' },
 ]
